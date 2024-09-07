@@ -1,1 +1,1 @@
-Welcome to the Team-Fwiends wiki!
+HERRROOOO FWIENDSSS!!! WELCOME TO SHITTY WOK HOW MAY I HERP YOU!!!
