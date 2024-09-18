@@ -4,9 +4,11 @@
 * Our meeting times are Fridays or Saturdays at 5:00-7:00 pm.
 
 
+
 **Choose your chat service: Important discussions should be recorded in your GitHub Issues, for example: which backend should we use? The online chat is for more informal or organizational discussions: should we meet next Thursday?**
 
 * We will use Discord for informal communication. Jira and GitHub Issues will be used for proper documentation.
+
 
 
 **Discuss options, approaches, etc. What will be your project? How will you build it? You will also have to soon choose, but not required for this Milestone (it might be too early to make some of these decisions):**
