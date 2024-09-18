@@ -7,7 +7,7 @@
 * Platform: JavaScript Web App 
 * IDE: VSCode 
 * Backend: AWS S3, Railway, MySQL 
-* Libraries: TBD 
+* Libraries: NodeJS standard libraries
 * APIs: TBD 
 * Package manager: npm 
 * Languages: Javascript, HTML, CSS
