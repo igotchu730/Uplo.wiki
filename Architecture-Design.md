@@ -1,5 +1,5 @@
 ## Architecture Document:
-             * Languages/Frameworks/Libraries/Services/APIs: 
+             *Languages/Frameworks/Libraries/Services/APIs: 
              *Languages: HTML, CSS, Javascript
              *Runtime Environment: Node js
              *Frameworks/Libraries: Express
