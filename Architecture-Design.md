@@ -21,3 +21,5 @@ Javascript, node and Express work together to build the backend and API. HTML an
 ![Design_4th_phase](https://github.com/user-attachments/assets/157194e0-5f21-4cbf-a2bf-6bcae197ae40)
 ![Design_about](https://github.com/user-attachments/assets/0617be78-0e4a-47c6-9ce1-95c8eeca2b91)
 * Readability: Wiki is accessible for readability
+
+![image](https://github.com/user-attachments/assets/381745fd-602d-4d59-a09b-4cb804a1e5a6)
