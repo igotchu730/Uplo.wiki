@@ -23,4 +23,5 @@ Javascript, node and Express work together to build the backend and API. HTML an
 * Readability: Wiki is accessible for readability
 
 ## Architecture Design:
-![COMP490-Architecture Design](https://github.com/user-attachments/assets/0cc7ac54-7a0b-4f3c-82d0-5ac313bcf278)
+![COMP490-Architecture Design](https://github.com/user-attachments/assets/0b05ebbd-9bba-40d6-94ce-af8cbb72deb9)
+
