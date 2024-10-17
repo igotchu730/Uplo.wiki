@@ -8,7 +8,7 @@
 * **Services:** MySQL, Railway, Heroku, Github
 * **APIs:** REST API
 
-Javascript, node and Express work together to build the backend and API. HTML and CSS handle the front-end providing a user interface for the file uploads. MySQL is the database that stores data concerning the files; whereas, Railway and Heroku deploy the backend. The REST API allows communication between the site allowing for users to upload, access, and have their files deleted. GitHub is the version control we are utilizing to manage the codebase. Through all these tools we are creating a streamlined and efficient development process that allows for a dynamic file sharing/upload website that is easily accessible for the user.
+Javascript, node and Express work together to build the backend and API. HTML and CSS handle the front-end providing a user interface for the file uploads. MySQL is the database that stores data concerning the files; whereas, Railway deploys the backend. The REST API allows communication between the site allowing for users to upload, access, and have their files deleted. GitHub is the version control we are utilizing to manage the codebase. Through all these tools we are creating a streamlined and efficient development process that allows for a dynamic file sharing/upload website that is easily accessible for the user.
 * Package/Build Manager: npm
 * Task Assignments: 
       **Front-End:** Joey Gomez and Moeeza Nasir
