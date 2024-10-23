@@ -10,7 +10,7 @@ Protection Plan
 All sensitive data will be hash and salted using BCrypt.
 Apply restricted policies to IAM Users on AWS.
 AWS Access keys will be roasted every 90 days per CIS AWS Benchmark.
-* Identify possible attack vectors—ways malicious users could try to exploit your software to gain unauthorized access. This includes root access to your server, access to other users' sensitive information (e.g., via XSS attacks), root access to your database, etc. Explain your protection plan.
+* **Identify possible attack vectors—ways malicious users could try to exploit your software to gain unauthorized access. This includes root access to your server, access to other users' sensitive information (e.g., via XSS attacks), root access to your database, etc. Explain your protection plan.**
 Uploading of malicious files. 
 Solution: Strict file type validation and sanitation.
 SQL Injections.
