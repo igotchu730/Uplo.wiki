@@ -1,6 +1,6 @@
 # **Legal Issues**
 * Identify any legal concerns related to your software.
-* *Users could potentially upload/share copyrighted material and/or illegal and harmful files via our software. 
+* Users could potentially upload/share copyrighted material and/or illegal and harmful files via our software. 
 * Is your software complying with all licensing agreements? List all third-party software you plan to use and ensure you have the right to use them as intended.
 N/A
 * Are there any intellectual property constraints from your client or the owner of some dataset you need to use? List them.
