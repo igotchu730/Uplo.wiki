@@ -1,4 +1,4 @@
-Security Issues
+## Security Issues
 Identify any security concerns related to your software.
 Potential of illegal and harmful files by users.
 Having no login system will mean lack of user authentication.
