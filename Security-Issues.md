@@ -1,9 +1,9 @@
 ## Security Issues
-* Identify any security concerns related to your software.
+* **Identify any security concerns related to your software.**
 Potential of illegal and harmful files by users.
 Having no login system will mean lack of user authentication.
 Data breaches, sensitive data about users or files they uploaded can be exposed.
-* Identify sensitive information stored by your software and explain how you plan to protect it.
+* **Identify sensitive information stored by your software and explain how you plan to protect it.**
 Private user credentials
 IP addresses, upload timestamps and file access logs
 Protection Plan
