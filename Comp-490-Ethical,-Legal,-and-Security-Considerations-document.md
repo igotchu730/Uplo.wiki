@@ -1,5 +1,5 @@
 Topics to Address:
-Ethical Issues
+# Ethical Issues
 Identify any ethical concerns related to your software.
 
 Does your software meet users' privacy expectations?
@@ -8,7 +8,7 @@ Could your software result in discrimination based on race, gender, religion, or
 
 Can your software be misused by some users to harm others or the public? How do you prevent this?
 
-Legal Issues
+## Legal Issues
 Identify any legal concerns related to your software.
 
 Is your software complying with all licensing agreements? List all third-party software you plan to use and ensure you have the right to use them as intended.
@@ -17,7 +17,7 @@ Are there any intellectual property constraints from your client or the owner of
 
 Can your users use your app to break the law, post copyrighted works on your web app, steal information, etc.?
 
-Security Issues
+### Security Issues
 Identify any security concerns related to your software.
 
 Identify sensitive information stored by your software and explain how you plan to protect it.
