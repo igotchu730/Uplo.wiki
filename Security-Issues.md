@@ -17,5 +17,4 @@ SQL Injections.
 Solution: Use parameterized queries.
 Server-side request forgery.
 Solution: Use presigned URLs.
-***
 
