@@ -1,7 +1,7 @@
 Topics to Address:
 # Ethical Issues
 * **Identify any ethical concerns related to your software.**
-    We will have access on the Amazon S3 console. This means that we will have access to user files unless we restrict our console access, which we plan to do.
+/n We will have access on the Amazon S3 console. This means that we will have access to user files unless we restrict our console access, which we plan to do.
 * **Does your software meet users' privacy expectations?**
 Yes, we plan to have a privacy section on the web app to explain what users can expect.
 * **Could your software result in discrimination based on race, gender, religion, or other factors? How does your software address these concerns?**
