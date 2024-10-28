@@ -39,3 +39,15 @@ SQL Injections.
 <br/>Solution: Use parameterized queries.
 Server-side request forgery.
 <br/>Solution: Use presigned URLs.
+
+# Compliance
+We will have our website comply with a variety of laws for international use; including:
+* GDPR 
+* CCPA 
+* COPPA 
+* DMCA 
+* etc
+<br/>
+Users will be able to access Terms and Conditions as well as Privacy Policy pages detailing data security, user consent, and major privacy compliance.
+<br/>
+
