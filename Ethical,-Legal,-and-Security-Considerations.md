@@ -43,10 +43,14 @@ Server-side request forgery.
 # Compliance
 We will have our website comply with a variety of laws for international use; including:
 * GDPR 
-* CCPA 
+* CCPA
+* CPRA
 * COPPA 
+* CalOPPA
+* EU Cookie Law
+* Eraser Button Law
 * DMCA 
-* etc
+* ADA
 <br/>
 Users will be able to access Terms and Conditions as well as Privacy Policy pages detailing data security, user consent, and major privacy compliance.
 <br/>
