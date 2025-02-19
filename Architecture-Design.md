@@ -16,10 +16,11 @@ Javascript, node and Express work together to build the backend and API. HTML an
 
 ## Embedded Images: 
 ![image](https://github.com/user-attachments/assets/15330efe-656e-4824-97f1-907c59868a00)
-![Design_2nd_phase](https://github.com/user-attachments/assets/8a2903f9-1822-40d2-9936-e18649782094)
-![Design_3rd_phase](https://github.com/user-attachments/assets/44da43c6-aed4-4ebb-9114-851037a26a28)
-![Design_4th_phase](https://github.com/user-attachments/assets/157194e0-5f21-4cbf-a2bf-6bcae197ae40)
-![Design_about](https://github.com/user-attachments/assets/0617be78-0e4a-47c6-9ce1-95c8eeca2b91)
+![image](https://github.com/user-attachments/assets/a6858b31-b2d5-4b22-a329-21c3d388c72f)
+![image](https://github.com/user-attachments/assets/3c43de33-3fb9-4ad7-a911-d340a2260c04)
+![image](https://github.com/user-attachments/assets/de84059f-32ce-457e-a3bd-64f05890e4c7)
+![image](https://github.com/user-attachments/assets/18788f40-77c1-42a0-9daf-4970ed431930)
+![image](https://github.com/user-attachments/assets/00a1acc1-2890-46dd-8104-50da5b13fef9)
 
 * Readability: Wiki is accessible for readability
 
