@@ -15,7 +15,7 @@ Javascript, node and Express work together to build the backend and API. HTML an
        **Back-End:** Alan Chu and Chris Guevara
 
 ## Embedded Images: 
-![Design_rough](https://github.com/user-attachments/assets/bf032944-eb20-4c52-82a9-daa1aa044ae0)
+![image](https://github.com/user-attachments/assets/15330efe-656e-4824-97f1-907c59868a00)
 ![Design_2nd_phase](https://github.com/user-attachments/assets/8a2903f9-1822-40d2-9936-e18649782094)
 ![Design_3rd_phase](https://github.com/user-attachments/assets/44da43c6-aed4-4ebb-9114-851037a26a28)
 ![Design_4th_phase](https://github.com/user-attachments/assets/157194e0-5f21-4cbf-a2bf-6bcae197ae40)
